@@ -1,1 +1,30 @@
-Welcome to the sysmo-nms.github.io wiki!
+Sysmo Wiki
+==========
+
+This a community wiki dedicated to [Sysmo], an open source monitoring and network management solution.
+
+Sysmo Core ressources
+---------------------
+**Install and configure**
+* [[Build and install Sysmo core|Build Sysmo Core]]
+* [[Build and deploy Sysmo workers|Deploying Sysmo Workers]]
+
+**Contributing**
+* [[NChecks overview|Sysmo NChecks]] 
+* [[Create NChecks module in Ruby|Developping NChecks in Ruby]]
+* [[Create NChecks module in Java|Developping NChecks in Java]]
+
+## Versioning
+See [[how the versions scheme work|Versioning and compatibility]].
+
+## Contributing
+See [[the list of future features|Todo List]].
+
+1. Fork it
+2. Create your feature branch (`git checkout -b my-new-feature`)
+3. Commit your changes (`git commit -am 'Add some feature'`)
+4. Push to the branch (`git push origin my-new-feature`)
+5. Create new Pull Request
+
+[Sysmo]: http://www.sysmo.io
+[Sysmo Operator UI]: http://www.sysmo.io/Products/
