@@ -41,7 +41,7 @@ $ sudo chmod 4755 /opt/sysmo-worker/utils/pping
 ```
 
 ### Configuration
-Workers must know where the are the main sysmo-core server and state server.
+Workers must know where are the main sysmo-core server and state server (Actually, the State server is build in the Core).
 
 Edit /opt/sysmo-worker/sysmo-worker.properties and modify the "master_node" property. Example if your sysmo-core server IP address is 192.168.0.1:
 ```
