@@ -53,7 +53,7 @@ state_server_port=9760
 ...
 ```
 * the ERLANG-COOKIE-STRING must match the cookie of the sysmo-core main server (*see $INSTALL_DIR/etc/vm.args*).
-* the *state_server_port* must match the one defined on sysmo-core in *$INSTALL_DIR/etc/sysmo.properties*.
+* the *state_server_port* must match the one defined on sysmo-core main server (*see $INSTALL_DIR/etc/sysmo.properties*).
 
 ### Launch
 To start a worker:
