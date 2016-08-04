@@ -1,6 +1,6 @@
 Build Sysmo-core server
 =======================
-To interact with the server, you will need to download/install our fantastic [Sysmo-operator UI](https://www.sysmo.io/Downloads) user interface.
+To interact with the server, you will need to download/install our fantastic [Sysmo-operator UI](http://www.sysmo.io/Downloads) user interface.
 
 ### Dependencies
 To build from sources, you will need the following dependencies:
