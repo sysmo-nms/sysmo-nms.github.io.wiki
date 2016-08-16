@@ -28,7 +28,7 @@ Your worker is now built at ./sysmo-worker.tar.gz.
 
 Java JRE >= 7 must be present on the target machine.
 
-By default, workers expect to be in the /opt directory. We are going to follow this convention for simplicity. You can change this behaviour by editing the %INSTALL_LOCATION%/sysmo-worker.properties file.
+By default, workers expect to be in the /opt directory. We are going to follow this convention for simplicity. You can change this behaviour by editing the *$INSTALL_LOCATION/sysmo-worker.properties* file.
 
 Once your sysmo-worker.tar.gz is located on the target machine, run the following:
 ```sh
