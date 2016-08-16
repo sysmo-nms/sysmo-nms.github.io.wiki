@@ -41,7 +41,7 @@ $ sudo chmod 4755 /opt/sysmo-worker/utils/pping
 ```
 
 ### Configuration
-Workers must know where are the main sysmo-core server and state server (Actually, the State server is built in the Core).
+Workers must know where are the main sysmo-core server and state server (Presently the State server is built in the Core).
 
 Edit /opt/sysmo-worker/sysmo-worker.properties and modify the "master_node" property. Example if your sysmo-core server IP address is 192.168.0.1:
 ```
@@ -52,8 +52,8 @@ state_server=192.168.0.1
 state_server_port=9760
 ...
 ```
-* the ERLANG-COOKIE-STRING must match the cookie of the sysmo-core main server (*see $INSTALL_DIR/etc/vm.args*).
-* the *state_server_port* must match the one defined on sysmo-core main server (*see $INSTALL_DIR/etc/sysmo.properties*).
+* the ERLANG-COOKIE-STRING must match the cookie of the sysmo-core main server (*see $INSTALL_DIR/etc/vm.args* on the Sysmo-Core server).
+* the *state_server_port* must match the one defined on sysmo-core main server (*see $INSTALL_DIR/etc/sysmo.properties* on the Sysmo-Core server).
 
 ### Launch
 To start a worker:
