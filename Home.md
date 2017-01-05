@@ -14,6 +14,10 @@ Sysmo Core ressources
 * [[Create NChecks module in Ruby|Developping NChecks in Ruby]]
 * [[Create NChecks module in Java|Developping NChecks in Java]]
 
+Sysmo Operator UI ressources
+----------------------------
+See the [Sysmo-Operator README](https://github.com/sysmo-nms/sysmo-operator/blob/master/README.md).
+
 ## Versioning
 See [[how the versions scheme work|Versioning and compatibility]].
 
