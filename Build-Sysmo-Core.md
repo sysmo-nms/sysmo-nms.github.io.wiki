@@ -48,8 +48,9 @@ There is no "install" target, so move the entire directory to your install locat
 ```sh
 $ sudo mv ./rel/sysmo/ /opt/
 ```
-#### Before first start ####
-See [[Finalize Sysmo Core install]]
-
+The following command will update the "admin" password, and generate a random Erlang Cookie (See the [Erlang documentation concerning cookies](http://erlang.org/doc/reference_manual/distributed.html#id87463) if you want to know more about it)
+```sh
+$ /opt/sysmo/bin/sysmo_relutils --update_cookie --update_admin_password="secretpassword"
+```
 ### What's next
 If you plan to have a huge number of elements to monitor, you can see the documentation for installing aditionnal workers at [[Deploying Sysmo Workers]].
