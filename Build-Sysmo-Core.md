@@ -52,5 +52,9 @@ The following command will update the "admin" password, and generate a random Er
 ```sh
 $ /opt/sysmo/bin/sysmo_relutils --update_cookie --update_admin_password="secretpassword"
 ```
+#### Start ####
+```sh
+$ /opt/sysmo/bin/sysmo start
+```
 ### What's next
 If you plan to have a huge number of elements to monitor, you can see the documentation for installing aditionnal workers at [[Deploying Sysmo Workers]].
