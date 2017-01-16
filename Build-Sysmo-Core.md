@@ -35,13 +35,6 @@ Type "q()." to quit the console.
 ##### Runtime dependencies
 Once built, the only runtime dependency is a Java-JRE >= 7.
 
-##### Set UID #####
-The portable ping executable must have root privileges if Sysmo-core is executed from a non root user.
-
-```sh
-$ sudo chown root ./rel/sysmo/utils/pping
-$ sudo chmod 4755 ./rel/sysmo/utils/pping
-```
 
 ##### Install #####
 There is no "install" target, so extract the generated package archive to your install location ("/opt" for example).
@@ -53,6 +46,15 @@ The following command will update the "admin" password, and generate a random Er
 ```sh
 $ /opt/sysmo/bin/sysmo_relutils --update_cookie --update_admin_password="secretpassword"
 ```
+
+##### Set UID #####
+The portable ping executable must have root privileges if Sysmo-core is executed from a non root user.
+
+```sh
+$ sudo chown root ./rel/sysmo/utils/pping
+$ sudo chmod 4755 ./rel/sysmo/utils/pping
+```
+
 #### Start ####
 ```sh
 $ /opt/sysmo/bin/sysmo start
