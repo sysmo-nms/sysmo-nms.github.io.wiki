@@ -22,9 +22,9 @@ $ git submodule update --init
 $ rake release
 ...
 ```
-A new fresh release is created in the ./rel/sysmo directory. You can use the executable to test it from here:
+A new fresh release is created in the ._build/default/rel/sysmo directory. You can use the executable to test it from here:
 ```sh
-$ ./rel/sysmo/bin/sysmo usage
+$ ./_build/default/rel/sysmo/bin/sysmo usage
 Usage: sysmo {start|start_boot <file>|foreground|stop|restart|reboot|ping|console|getpid|console_clean|console_boot <file>|attach|eval|remote_console|upgrade}
 $ ./rel/sysmo/bin/sysmo console
 ```
@@ -44,9 +44,10 @@ $ sudo chmod 4755 ./rel/sysmo/utils/pping
 ```
 
 ##### Install #####
-There is no "install" target, so move the entire directory to your install location ("/opt" for example).
+There is no "install" target, so extract the generated package archive to your install location ("/opt" for example).
 ```sh
-$ sudo mv ./rel/sysmo/ /opt/
+$ rake pack
+$ tar -C /opt -xa _build/sysmo-x64.tgz
 ```
 The following command will update the "admin" password, and generate a random Erlang Cookie (See the [Erlang documentation concerning cookies](http://erlang.org/doc/reference_manual/distributed.html#id87463) if you want to know more about it)
 ```sh
