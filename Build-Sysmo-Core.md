@@ -47,9 +47,9 @@ $ sudo chmod 4755 ./rel/sysmo/utils/pping
 There is no "install" target, so extract the generated package archive to your install location ("/opt" for example).
 ```sh
 $ rake pack
-$ tar -C /opt -xa _build/sysmo-x64.tgz
+$ tar -C /opt -xzf _build/sysmo-x64.tgz
 ```
-The following command will update the "admin" password, and generate a random Erlang Cookie (See the [Erlang documentation concerning cookies](http://erlang.org/doc/reference_manual/distributed.html#id87463) if you want to know more about it)
+The following command will update the "admin" password, and generate a random Erlang Cookie (See the [Erlang documentation concerning cookies](http://erlang.org/doc/reference_manual/distributed.html#id87463) if you want to know more about it).
 ```sh
 $ /opt/sysmo/bin/sysmo_relutils --update_cookie --update_admin_password="secretpassword"
 ```
