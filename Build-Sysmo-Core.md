@@ -47,13 +47,15 @@ The following command will update the "admin" password, and generate a random Er
 $ /opt/sysmo/bin/sysmo_relutils --update_cookie --update_admin_password="secretpassword"
 ```
 
-##### Set UID #####
+##### Permissions #####
 The portable ping executable must have root privileges if Sysmo-core is executed from a non root user.
 
 ```sh
-$ sudo chown root ./rel/sysmo/utils/pping
-$ sudo chmod 4755 ./rel/sysmo/utils/pping
+$ sudo chown root /opt/sysmo/utils/pping
+$ sudo chmod 4755 /opt/sysmo/utils/pping
 ```
+
+Of course the user running the daemon must have read-write permission on /opt/sysmo.
 
 #### Start ####
 ```sh
