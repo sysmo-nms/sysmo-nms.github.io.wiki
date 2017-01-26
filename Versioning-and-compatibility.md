@@ -11,3 +11,7 @@ The minor version denote an important Security/Bugfixes/Enhencement release. Ope
 
 ## Patch version ##
 Patch numbers are used for smaller releases providing non vital bugfixes/enhencements.
+
+# Briefly
+* You must use a Sysmo-Core UI matching the version of the Sysmo-Core server (Operator 2.x.x with Core 2.x.x)
+* You must not upgrade to a Sysmo-Core major version (Core-2.x.x to Core-3.x.x).
