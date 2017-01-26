@@ -10,4 +10,4 @@ The major version can denote:
 The minor version denote an important Security/Bugfixes/Enhencement release. Operator and Core does not need to match.
 
 ## Patch version ##
-Patch numbers are used for smaller releases providing no vital bugfixes/enhencements.
+Patch numbers are used for smaller releases providing non vital bugfixes/enhencements.
