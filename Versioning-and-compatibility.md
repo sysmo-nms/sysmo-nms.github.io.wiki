@@ -1,5 +1,5 @@
 # Major.Minor.Patch #
-Sysmo Core and Operator uses three numbers "Major"."Minor"."Patch" (ie: 1.1.1).
+Sysmo-Core and Sysmo-Operator uses three numbers "Major"."Minor"."Patch" (ie: 1.1.1).
 
 ## Major version ##
 The major version can denote:
