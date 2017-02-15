@@ -17,7 +17,7 @@ Sysmo Core ressources
 Sysmo Operator UI ressources
 ----------------------------
 Tips:
-* [[Activate and Raise Newly Opened Window (Operator Actions)|Focus On Operator Actions]]
+* [[Activate and Raise Newly Opened Window (Operator Actions) on KDE|KDE Focus stealing prevention]]
 
 See the [Sysmo-Operator README](https://github.com/sysmo-nms/sysmo-operator/blob/master/README.md).
 
