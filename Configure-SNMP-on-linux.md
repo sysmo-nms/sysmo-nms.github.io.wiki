@@ -4,8 +4,8 @@ Configure SNMP on Linux
 Install and start snmpd. The following example is made on a CentOS machine. Adapt to your own distribution.
 ```sh
 $ sudo yum install net-snmp net-snmp-utils
-$ systemctl enable snmpd
-$ systemctl start snmpd
+$ sudo systemctl enable snmpd
+$ sudo systemctl start snmpd
 ```
 
 Edit /etc/snmp/snmpd.conf
