@@ -8,14 +8,13 @@ $ sudo systemctl enable snmpd
 $ sudo systemctl start snmpd
 ```
 
-Edit /etc/snmp/snmpd.conf
+Edit /etc/snmp/snmpd.conf (This is a minimal config file giving all acess to the "superSecure" community).
 ```sh
 #       sec.name   source        community
 com2sec superAdmin default       superSecure
 
 #       groupName      securityModel securityName
 group   superGroup     v2c           superAdmin
-group   superGroup     v1            superAdmin
 
 #       name           incl/excl     subtree         mask(optional)
 view    superView      included      .1
