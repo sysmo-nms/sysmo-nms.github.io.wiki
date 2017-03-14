@@ -1,0 +1,36 @@
+Configure SNMP on Linux
+=======================
+
+Install and start snmpd. The following example is made on a CentOS machine. Adapt to your own distribution.
+```sh
+$ sudo yum install net-snmp net-snmp-utils
+$ systemctl enable snmpd
+$ systemctl start snmpd
+```
+
+Edit /etc/snmp/snmpd.conf
+```sh
+#       sec.name   source        community
+com2sec superAdmin default       superSecure
+
+#       groupName      securityModel securityName
+group   superGroup     v2c           superAdmin
+group   superGroup     v1            superAdmin
+
+#       name           incl/excl     subtree         mask(optional)
+view    superView      included      .1
+
+#       group          context sec.model sec.level prefix read          write  notif
+access  superGroup     ""      v2c       noauth    exact  superView     none   none
+
+```
+
+Then restart the daemon:
+```sh
+$ sudo systemctl restart snmpd
+```
+
+Try:
+```sh
+$ snmpwalk -v 2c -c superSecure 127.0.0.1
+```
