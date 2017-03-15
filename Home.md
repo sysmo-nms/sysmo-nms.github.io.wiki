@@ -6,7 +6,8 @@ This a community wiki dedicated to [Sysmo], an open source monitoring and networ
 Sysmo Core ressources
 ---------------------
 **Install and configure**
-* [[Build and install Sysmo core|Build Sysmo Core]]
+* [[Build Sysmo core|Build Sysmo Core]]
+* [[Install Sysmo core|Install Sysmo Core]]
 * [[Build and deploy Sysmo workers|Deploying Sysmo Workers]]
 
 **Contributing**
