@@ -9,6 +9,8 @@ Sysmo Core ressources
 * [[Build Sysmo core|Build Sysmo Core]]
 * [[Install Sysmo core|Install Sysmo Core]]
 * [[Build and deploy Sysmo workers|Deploying Sysmo Workers]]
+* [[Configure SNMP on Linux|Configure SNMP on Linux]]
+* [[Configure SNMP on BSD|Configure SNMP on BSD]]
 
 **Contributing**
 * [[NChecks overview|Sysmo NChecks]] 
