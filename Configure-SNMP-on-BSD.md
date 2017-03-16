@@ -11,7 +11,7 @@ root@freebsd# pkg install bsnmp-ucd
 Edit /etc/rc.conf to enable snmpd at startup
 ```sh
 [...]
-enable_bsnmpd="YES"
+bsnmpd_enable="YES"
 [...]
 ```
 
