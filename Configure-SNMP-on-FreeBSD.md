@@ -1,5 +1,5 @@
-Configure SNMP on Linux
-=======================
+Configure SNMP on FreeBSD
+=========================
 
 Install additional snmp modules:
 ```sh
