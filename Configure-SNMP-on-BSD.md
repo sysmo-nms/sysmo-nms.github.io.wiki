@@ -1,9 +1,11 @@
-Configure SNMP on FreeBSD
-=========================
+Configure SNMP on BSD
+=====================
+
+These commands are ran on a FreeBSD machine. Adapt it to your BSD distribution. All of them (OpenBSD, NetBSD), uses "bsnmpd" daemon. It should works the same.
 
 Install additional snmp modules:
 ```sh
-# pkg install bsnmp-ucd
+root@freebsd# pkg install bsnmp-ucd
 ```
 
 Edit /etc/rc.conf to enable snmpd at startup
@@ -25,7 +27,7 @@ begemotSnmpdModulePath."ucd"    = "/usr/local/lib/snmp_ucd.so"
 
 Then start the daemon:
 ```sh
-# service bsnmpd start
+root@freebsd# service bsnmpd start
 ```
 
 Try:
