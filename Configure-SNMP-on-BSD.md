@@ -3,7 +3,7 @@ Configure SNMP on BSD
 
 These commands are ran on a FreeBSD machine. Adapt it to your BSD distribution. All of them (OpenBSD, NetBSD), uses "bsnmpd" daemon. It should works the same.
 
-Install additional snmp modules:
+Install additional snmp module to expose memory and CPU usage:
 ```sh
 root@freebsd# pkg install bsnmp-ucd
 ```
