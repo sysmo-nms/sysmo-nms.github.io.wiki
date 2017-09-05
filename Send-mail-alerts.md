@@ -20,3 +20,5 @@ mail_from=sysmo@supmachine.mydomain.fr
 mail_to=system@mydomain.fr
 
 ```
+Note that this is a very simple mail system, wich do not support multiple recipients or groups.
+A running server will send every status change to the recipient. On application restart, the state of send alerts is not kept. This meen, you will receive a mail for each check on reboot.
