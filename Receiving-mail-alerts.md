@@ -1,4 +1,4 @@
-# Sending mail
+# Configuration for sending mail on each status change
 For the sysmo-core application to send mails on each status move, edit the */etc/sysmo-nms/sysmo.properties* file.
 For example:
 ```
