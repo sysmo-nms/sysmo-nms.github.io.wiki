@@ -7,11 +7,11 @@ To interact with the server, you will need to download/install our fantastic [Sy
 To build from sources, you will need the following dependencies:
 * Git
 * Java JDK version 7 minimum
-* A complete Erlang installation
+* A complete Erlang installation >= 19.0
 * A Go compiler >= 1.4
 * Ruby Rake
 
-Sysmo is actually developed with Openjdk-7, Erlang-17.6 and Go-1.4.2. Other setup should work but are not tested.
+Sysmo is actually developed with Openjdk-1.8.0, Erlang-19.3.6 and Go-1.7.5. Other setup should work but are not tested.
 
 ### Building
 
@@ -27,7 +27,7 @@ A new fresh release is created in the ._build/default/rel/sysmo directory. You c
 ```sh
 $ ./_build/default/rel/sysmo/bin/sysmo usage
 Usage: sysmo {start|start_boot <file>|foreground|stop|restart|reboot|ping|console|getpid|console_clean|console_boot <file>|attach|eval|remote_console|upgrade}
-$ ./rel/sysmo/bin/sysmo console
+$ ./_build/default/rel/sysmo/bin/sysmo console
 ```
 Type "q()." to quit the console.
 
