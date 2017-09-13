@@ -11,7 +11,7 @@ To build from sources, you will need the following dependencies:
 * A Go compiler >= 1.4
 * Ruby Rake
 
-Sysmo is actually developed with Openjdk-1.8.0, Erlang-19.3.6 and Go-1.7.5. Other setup should work but are not tested.
+Sysmo is presently developed with Openjdk-1.8.0, Erlang-19.3.6 and Go-1.7.5. Other setup should work but are not tested.
 
 ### Building
 
@@ -56,21 +56,20 @@ $ sudo chown root /opt/sysmo/utils/pping
 $ sudo chmod 4755 /opt/sysmo/utils/pping
 ```
 
-The user running the daemon must have read permission on /opt/sysmo.
-The user running the daemon must have read-write permission on /opt/sysmo/var.
+The user running the daemon must have read permission on /opt/sysmo and read-write permission on /opt/sysmo/var.
 
 #### Start ####
 ```sh
 $ /opt/sysmo/bin/sysmo start
 ```
 
-### Networking
-The following ports must be accessible from the outside in the following cases:
+### Sysmo-Core Networking
+These ports must be accessible from the outside in the following cases:
 
 ##### Sysmo-Operator clients accessing the application
-These ports must be opened:
+Must be opened:
 * port 9758 (client TCP connexion),
-* port 9759 (web servicesand websocket).
+* port 9759 (web services and websocket).
 
 ##### Sysmo-Worker nodes offering ressources to the core server
 These ports must be opened:
