@@ -108,7 +108,7 @@ Note that:
 - The logs are located at _build/debug/rel/sysmo/log/,
 - pping is not setuid so CheckICMP will raize a "permission denied error"
 
-It is sometimes util to start the erlang vm without starting the application (for example, for starting each elements manualy), with the "console_clean" option:
+It is sometimes usefull to start the erlang vm without starting the application (for example, for starting each elements manualy), with the "console_clean" option:
 ```sh
 $ ./_build/debug/rel/sysmo/bin/sysmo console_clean
 ```
