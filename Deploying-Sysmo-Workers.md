@@ -4,7 +4,7 @@ Deploying Sysmo Workers
 
 Workers regularly try to connect to the main server, and if they succeed declare themself has a possible resource.
 
-The Sysmo-core server balance the load between all known workers and his own NChecks resource.
+The Sysmo-core server balance the load between all known workers.
 
 ## Runtime dependencies
 * Java JDK version 7 minimum
