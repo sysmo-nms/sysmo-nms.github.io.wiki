@@ -28,7 +28,6 @@ See the [Sysmo-Operator README](https://github.com/sysmo-nms/sysmo-operator/blob
 See [[how the versions scheme work|Versioning and compatibility]].
 
 ## Contributing
-See [[the list of future features|Todo List]].
 
 1. Fork it
 2. Create your feature branch (`git checkout -b my-new-feature`)
