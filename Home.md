@@ -7,7 +7,6 @@ Sysmo Core ressources
 ---------------------
 **Install and configure**
 * [[Build Sysmo core|Build Sysmo Core]]
-* [[Install Sysmo core|Install Sysmo Core]]
 * [[Build and deploy Sysmo workers|Deploying Sysmo Workers]]
 * [[Configure sysmo-core for receiving mail alerts|Receiving mail alerts]]
 * [[Configure SNMP on Linux|Configure SNMP on Linux]]
